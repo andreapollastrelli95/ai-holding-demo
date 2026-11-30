@@ -18,7 +18,7 @@ function loadEnv() {
     if (m) env[m[1]] = m[2].replace(/^["']|["']$/g, '')
   }
   if (!env.GEMINI_API_KEY) return { error: 'GEMINI_API_KEY mancante in gemini.env.' }
-  return { key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-2.5-flash' }
+  return { key: env.GEMINI_API_KEY, model: env.GEMINI_MODEL || 'gemini-flash-latest' }
 }
 
 async function generate({ system, prompt }) {
